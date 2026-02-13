@@ -1,0 +1,36 @@
+{
+    "rows": 10,
+    "cols": 10,
+    "tiles": [
+        {
+            "x": 0,
+            "y": 0,
+            "walkable": false
+        },
+        {
+            "x": 0,
+            "y": 1,
+            "walkable": false
+        },
+        {
+            "x": 2,
+            "y": 4,
+            "walkable": false
+        },
+        {
+            "x": 2,
+            "y": 5,
+            "walkable": false
+        },
+        {
+            "x": 7,
+            "y": 8,
+            "walkable": false
+        },
+        {
+            "x": 7,
+            "y": 9,
+            "walkable": false
+        }
+    ]
+}
